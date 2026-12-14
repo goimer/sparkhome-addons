@@ -1,5 +1,5 @@
 name: SparkHome Bridge
-version: "0.1.7"
+version: "0.1.8"
 slug: sparkhome_bridge
 description: Connect Home Assistant to the SparkHome remote access relay
 url: https://sparkhome.cn
